@@ -56,7 +56,7 @@ check "devbox: lists scripts in file order, hiding the picker under either spell
   "$listing" "$("$runpick" --list)"
 
 check "devbox: preview shows a string script's command" \
-  "deliberately wrong" \
+  "echo hi && echo there" \
   "$("$runpick" --preview inline)"
 
 check "devbox: preview joins an array script one line per entry" \
